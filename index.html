@@ -59,7 +59,13 @@
       <div id="list"></div>
  <div style="margin-top: 28px; padding: 16px; background: #0e0e18; border: 1px solid #bc13fe; border-radius: 16px; box-shadow: 0 0 20px rgba(188, 19, 254, 0.25);">
         <h3 style="margin-bottom: 12px; color: #00f3ff; text-shadow: 0 0 8px #00f3ff;">🔥 Из Яндекс Музыки — Misery. (pupsies)</h
-      <iframe frameborder="0" allow="clipboard-write" style="border:none; width:100%; max-width:614px; height:210px; border-radius: 12px;" src="https://yandex.ru"></iframe>
+       <div id="ym-widget"></div>
+        <script>
+          const ymDomain = "https://yandex.ru";
+          const ymPath = "/iframe/album/43345386";
+          document.getElementById("ym-widget").innerHTML =
+            '<iframe frameborder="0" allow="clipboard-write" style="border:none; width:100%; max-width:614px; height:210px; border-radius:12px;" src="' + ymDomain + ymPath + '"></iframe>';
+        </script>
       </div>
   </div>
 
