@@ -8,7 +8,6 @@
     :root {
       --bg-main: #07070c;
       --bg-panel: #0e0e17;
-      --bg-card: #151522;
       --bg-hover: #1e1e30;
       --neon-cyan: #00f3ff;
       --neon-purple: #bc13fe;
@@ -32,14 +31,12 @@
       overflow: hidden;
     }
 
-    /* Основная сетка */
     .app-container {
       display: flex;
       flex: 1;
       overflow: hidden;
     }
 
-    /* Боковое меню */
     .sidebar {
       width: 240px;
       background-color: var(--bg-panel);
@@ -93,7 +90,6 @@
       margin-top: 10px;
     }
 
-    /* Главная зона */
     .main-content {
       flex: 1;
       overflow-y: auto;
@@ -102,7 +98,6 @@
                   radial-gradient(circle at top left, rgba(0, 243, 255, 0.1), transparent 40%);
     }
 
-    /* Шапка плейлиста */
     .hero-banner {
       display: flex;
       align-items: flex-end;
@@ -146,7 +141,6 @@
       font-size: 14px;
     }
 
-    /* Список треков */
     .track-list {
       width: 100%;
       border-collapse: collapse;
@@ -165,7 +159,6 @@
     .track-row {
       cursor: pointer;
       transition: 0.2s;
-      border-radius: 8px;
     }
 
     .track-row:hover {
@@ -201,7 +194,6 @@
       color: var(--text-muted);
     }
 
-    /* Нижний плеер */
     .player-bar {
       height: 90px;
       background-color: #0a0a12;
@@ -331,7 +323,6 @@
 <body>
 
   <div class="app-container">
-    <!-- Боковая панель -->
     <aside class="sidebar">
       <div class="logo">NEONFY</div>
       <ul class="nav-menu">
@@ -347,7 +338,6 @@
       </ul>
     </aside>
 
-    <!-- Основной экран -->
     <main class="main-content">
       <div class="hero-banner">
         <div class="hero-cover">🎧</div>
@@ -367,14 +357,11 @@
             <th>⏱</th>
           </tr>
         </thead>
-        <tbody id="track-table-body">
-          <!-- Треки добавляются через JS -->
-        </tbody>
+        <tbody id="track-table-body"></tbody>
       </table>
     </main>
   </div>
 
-  <!-- Нижний плеер -->
   <footer class="player-bar">
     <div class="now-playing">
       <div class="mini-cover">🎵</div>
@@ -408,17 +395,29 @@
   <audio id="audio-player"></audio>
 
   <script>
-    // СПИСОК ТРЕКОВ (замените ссылки в поле src на свои .mp3 файлы)
     const tracks = [
       {
         title: "Midnight Tokyo",
         artist: "Neon Runner",
         album: "Cyberpunk Nights",
-        duration: "2:15",
+        duration: "6:12",
         src: "https://soundhelix.com"
       },
       {
         title: "808 Bassline",
         artist: "Dark Trap",
         album: "Underground",
-        duration: "3:04",
+        duration: "7:05",
+        src: "https://soundhelix.com"
+      },
+      {
+        title: "Electric Dreams",
+        artist: "Synthwave Boy",
+        album: "Retro Future",
+        duration: "5:44",
+        src: "https://soundhelix.com"
+      },
+      {
+        title: "Purple Haze",
+        artist: "Ghost Beat",
+        album: "Night Drive",
